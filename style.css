@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  letter-spacing: 1px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  padding: 12px;
+  background-color: #dcdcdc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.stop-watch-holder {
+  width: 100%;
+  max-width: 360px;
+  background-color: #988f6d;
+  padding-block: 1.8rem;
+  border: 2px solid #0d0c12fb;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: rgb(146, 145, 124) 0px 15px 20px;
+  position: relative;
+}
+
+.heading {
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  color: #06172d;
+  margin-bottom: 1.4rem;
+  letter-spacing: 1px;
+}
+
+.clockHolder {
+  width: 140px;
+  padding-block: 6px;
+  background-color: #2e222e;
+  text-align: center;
+  margin: 0 auto;
+  border-radius: 4px;
+}
+
+#clock {
+  font-size: 1rem;
+  color: white;
+}
+
+.countDown {
+  font-size: clamp(2.3rem, 4vw, 3rem);
+  font-weight: 500;
+  color: rgb(57, 41, 21);
+  margin-block: clamp(2.6rem, 4vw, 3rem);
+}
+
+.button-box {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-inline: 20px;
+  width: 100%;
+  gap: clamp(15px, 2vw, 20px);
+  margin-top: 1.2rem;
+}
+
+button {
+  font-size: clamp(0.85rem, 2vw, 1rem);
+  font-weight: 600;
+  letter-spacing: 1px;
+  background-color: #41b30d;
+  padding: 8px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.3s linear;
+
+  &:hover {
+    background-color: black;
+    color: #f5ee62;
+  }
+}
+
+.stop-btn {
+  background-color: rgb(244, 14, 14);
+}
+
+.clear-btn {
+  background-color: #dcc705;
+}
+
+
+/* Yellow Stand Base */
+.clockHolder::after {
+  content: "Stopwatch #2025";
+  color: #e8c320;
+  font-size: 11px;
+  position: absolute;
+  bottom: -24px;
+  padding-block: 2px;
+  left: 50%;
+  width: 55%;
+  height: 15px;
+  background-color: #0d0c12fb;
+  transform: translateX(-50%);
+  border-radius: 10px 10px 12px 12px;
+}
