@@ -1,8 +1,12 @@
 # StopWatch
 
-A responsive stopwatch web application built with Vanilla JavaScript, HTML, and CSS. It accurately tracks elapsed time with multiple parameters.
+A responsive stopwatch web application built with Vanilla JavaScript, HTML, and CSS. It accurately tracks elapsed time with multiple parameters.(An old project built in 2025)
 
 **Live Demo:** [Click here to view the app](https://stopwatch-app55.vercel.app/)
+
+## Screenshot
+
+![Stopwatch App Screenshot](./Images/screenshot.JPG)
 
 ## Features
 
